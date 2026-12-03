@@ -1,0 +1,19 @@
+{
+  "source": "https://www.cb.com.tr/ofisler/tim",
+  "overrides": {
+    "hilal-durmaz-21886": {
+      "title": "Ofis Direktörü",
+      "group": "office"
+    }
+  },
+  "hidden": [],
+  "manualPeople": [
+    {
+      "id": "elif-oymak-manual",
+      "name": "Elif Oymak",
+      "title": "Asistan",
+      "group": "office",
+      "photo": ""
+    }
+  ]
+}
