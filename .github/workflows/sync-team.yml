@@ -18,16 +18,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch official team list
+      - name: Fetch CB TİM team and listings
         run: node scripts/sync-team.mjs
+      - name: Fetch current office listings
+        run: node scripts/sync-listings.mjs
       - name: Publish changed team data
         run: |
-          if git diff --quiet -- team-data.json; then
-            echo 'No team changes.'
+          if git diff --quiet -- team-data.json office-listings.json; then
+            echo 'No team or listing changes.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add team-data.json
-          git commit -m 'Sync CB TİM team list'
+          git add team-data.json office-listings.json
+          git commit -m 'Sync CB TİM team and office listings'
           git push
