@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-03T07:29:43.153Z",
+  "updatedAt": "2026-12-03T07:32:41.0933533Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -136,13 +136,6 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/631/AYTEKİN ASLAN FOTOĞRAF_U2SC6O2SQ0_295X350.jpg"
     },
     {
-      "id": "guler-alemdar-26319",
-      "name": "Güler Alemdar",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5502/PHOTO-2026-08-15-11-39-35_J4TDKC50L6_295X350.jpg"
-    },
-    {
       "id": "ali-oner-12991",
       "name": "Ali Öner",
       "title": "Gayrimenkul Danışmanı",
@@ -269,13 +262,6 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/5689/WhatsApp-Image-2026-10-26-at-13-30-29_YYX9Y8YT0W_295X350.jpeg"
     },
     {
-      "id": "eser-birengel-26475",
-      "name": "Eser Birengel",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5468/file-00000000c78081f4801ffc08793a0884-Eser-Birengel_ZHWEG6O4DJ_295X350.png"
-    },
-    {
       "id": "filiz-oztekin-27509",
       "name": "Filiz Öztekin",
       "title": "Gayrimenkul Danışmanı",
@@ -341,7 +327,7 @@
     {
       "id": "elif-oymak-manual",
       "name": "Elif Oymak",
-      "title": "Asistan",
+      "title": "Ofis Asistanı",
       "group": "office",
       "photo": ""
     }

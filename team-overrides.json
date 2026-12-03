@@ -4,9 +4,16 @@
     "hilal-durmaz-21886": {
       "title": "Ofis Direktörü",
       "group": "office"
+    },
+    "elif-oymak-manual": {
+      "title": "Ofis Asistanı",
+      "group": "office"
     }
   },
-  "hidden": [],
+  "hidden": [
+    "guler-alemdar-26319",
+    "eser-birengel-26475"
+  ],
   "manualPeople": [
     {
       "id": "elif-oymak-manual",
