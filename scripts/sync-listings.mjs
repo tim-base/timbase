@@ -47,6 +47,7 @@ function extractListings(html) {
     const roomFeature = cleanText(featureDivs.find(item => /flaticon-bed/i.test(item)) ?? '');
     const rooms = roomFeature.match(/\d+\s*\+\s*\d+/)?.[0] ?? '';
     const price = cleanText(card.match(/<span\b[^>]*class=["'][^"']*\bh5\s+text-primary\s+m-0\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? '');
+    const agent = cleanText(card.match(/<a\b(?=[^>]*\bclass=["'][^"']*\bowner-name\b[^"']*["'])[^>]*>([\s\S]*?)<\/a>/i)?.[1] ?? '');
     if (!id || !title || !/^https:\/\/media\.cb\.com\.tr\//i.test(image) || !price) return null;
     return {
       id,
@@ -59,6 +60,7 @@ function extractListings(html) {
       area,
       rooms,
       price,
+      agent,
       image,
       url: new URL(href, baseUrl).href
     };
