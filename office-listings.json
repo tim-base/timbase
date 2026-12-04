@@ -1,8 +1,83 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-03T07:55:53.020Z",
-  "total": 164,
+  "updatedAt": "2026-12-04T13:55:05.269Z",
+  "total": 169,
   "listings": [
+    {
+      "id": "385206",
+      "title": "SAKARYA KAYNARCA YENİÇAM'DA YOLA CEPHELİ 3.577 M² SATILIK TARLA",
+      "type": "Kiralık",
+      "category": "Tarla",
+      "city": "SAKARYA",
+      "district": "KAYNARCA",
+      "neighborhood": "YENİÇAM M",
+      "area": "",
+      "rooms": "",
+      "price": "₺4.200.000",
+      "agent": "Asuman Kavi Balcıoğlu",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5763/SAKARYA_PRYLAKYS45_331X224.png",
+      "url": "https://www.cb.com.tr/sakarya-kaynarca-yenicam-kiralik/tarla/385206"
+    },
+    {
+      "id": "385203",
+      "title": "ÜSKÜDAR'DA TABELA DEĞERİ YÜKSEK SATILIK DÜKKAN",
+      "type": "Satılık",
+      "category": "Dükkan / Mağaza",
+      "city": "İSTANBUL",
+      "district": "ÜSKÜDAR",
+      "neighborhood": "ARAKİYECİ HACI CAFER",
+      "area": "170 m²",
+      "rooms": "",
+      "price": "₺17.500.000",
+      "agent": "Asuman Kavi Balcıoğlu",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5763/11_0V3P10N5DZ_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-uskudar-zeynep-kamil-satilik/dukkan-magaza/385203"
+    },
+    {
+      "id": "385025",
+      "title": "Maltepe gedik center 2+1 satılık",
+      "type": "Satılık",
+      "category": "Bahçe Dubleks",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAĞLAR BAŞI",
+      "area": "",
+      "rooms": "",
+      "price": "₺12.500.000",
+      "agent": "Ali Veysel Başalak",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5760/IMG-9810_SYFO5FCF1P_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/bahce-dubleks/385025"
+    },
+    {
+      "id": "385024",
+      "title": "Gedik center satılık 2+1",
+      "type": "Satılık",
+      "category": "Bahçe Dubleks",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAĞLAR BAŞI",
+      "area": "",
+      "rooms": "",
+      "price": "₺11.750.000",
+      "agent": "Ali Veysel Başalak",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5760/IMG-9810_1RLUD5VS3L_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/bahce-dubleks/385024"
+    },
+    {
+      "id": "384874",
+      "title": "Petrol-iş te merkezi konumda 2+1 satılık daire",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "KARTAL",
+      "neighborhood": "PETROL-İŞ",
+      "area": "90 m²",
+      "rooms": "",
+      "price": "₺9.350.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5758/WhatsApp-Image-2026-12-02-at-11-43-50_4062H1YUB8_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-petrolis-satilik/daire/384874"
+    },
     {
       "id": "384364",
       "title": "PENDİK SAPANBAĞLARINDA MARMARAY SOKAĞINDA 1+0TERS DUBLEKS SATLIK DAİRE",
@@ -32,21 +107,6 @@
       "agent": "Funda Vurucu Dumlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/5746/fe1ea372-9b39-49fe-a04c-6ba56e12f831_XP98655N91_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-atasehir-atasehir-ferhat-pasa-kiralik/ticari-bina/384134"
-    },
-    {
-      "id": "384037",
-      "title": "TUZLA POSTANE MAHALLESİ'NDE SIFIR 2+1 KİRALIK DAİRELER",
-      "type": "Kiralık",
-      "category": "Daire",
-      "city": "İstanbul-Anadolu",
-      "district": "Tuzla",
-      "neighborhood": "Postane",
-      "area": "",
-      "rooms": "",
-      "price": "₺40.000",
-      "agent": "Gizem Balaban",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5744/WhatsApp-Image-2026-09-22-at-15-02-48-6-_Y4QA3G63X5_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-postane-kiralik/daire/384037"
     },
     {
       "id": "384034",
@@ -392,21 +452,6 @@
       "agent": "Türkan Dinç",
       "image": "https://media.cb.com.tr/StockMediaFiles/5699/605539_WYNHZQ1T66_331X224.jpg",
       "url": "https://www.cb.com.tr/denizli-bekilli-yesiloba-satilik/tarla/380698"
-    },
-    {
-      "id": "380612",
-      "title": "Zümrütevler Barış caddesin'de 2+1 Satılık Daire",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAŞIBÜYÜK",
-      "area": "80 m²",
-      "rooms": "3+1",
-      "price": "₺5.350.000",
-      "agent": "Senem Taş",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5700/IMG-8723_S69DOW4QD7_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-zumrutevler-satilik/daire/380612"
     },
     {
       "id": "380611",
@@ -1414,6 +1459,21 @@
       "url": "https://www.cb.com.tr/erzincan-uzumlu-cardakli-satilik/tarla/359130"
     },
     {
+      "id": "357951",
+      "title": "Maltepe Bağlarbaşı 3+1 Fırsat Daire",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAĞLAR BAŞI",
+      "area": "150 m²",
+      "rooms": "3+1",
+      "price": "₺6.450.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5387/WhatsApp-Image-2026-07-07-at-10-20-15-2-_YCXD6RIKLX_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/daire/357951"
+    },
+    {
       "id": "354659",
       "title": "İDEALTEPE E5'TE PRESTİJLİ BİNADA KDVLİ 400 M2 KİRALIK PLAZA KATI",
       "type": "Kiralık",
@@ -1442,6 +1502,21 @@
       "agent": "Oğulcan Süleyman Evran",
       "image": "https://media.cb.com.tr/StockMediaFiles/5345/dji-fly-20260621-141832-0069-1782041992307-photo-beautify_NQ7AUXIEPG_331X224.JPG",
       "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-yakacik-yeni-satilik/villa/354236"
+    },
+    {
+      "id": "353513",
+      "title": "MARMARA ADASINDA DENİZE YAKIN 211 M2 SATILIK ARSA",
+      "type": "Satılık",
+      "category": "İmarlı",
+      "city": "BALIKESİR",
+      "district": "MARMARA",
+      "neighborhood": "ÇINARLI K",
+      "area": "",
+      "rooms": "",
+      "price": "₺2.300.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5339/PHOTO-2026-06-18-12-38-49_0PFQOHVKJ2_331X224.jpg",
+      "url": "https://www.cb.com.tr/balikesir-marmara-cinarli-satilik/imarli/353513"
     },
     {
       "id": "359941",

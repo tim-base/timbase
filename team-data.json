@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-03T07:32:41.0933533Z",
+  "updatedAt": "2026-12-04T13:54:56.615Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -24,18 +24,18 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/12/1681_OIYGF1BTC5_295X350.jpg"
     },
     {
-      "id": "ferhat-ates-20268",
-      "name": "Ferhat Ateş",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/4081/IFND3202_77NUBP5Z2K_295X350.JPG"
-    },
-    {
       "id": "ali-veysel-basalak-20840",
       "name": "Ali Veysel Başalak",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5132/tempImageXubsP2_RYVVNU4IVB_295X350.jpg"
+    },
+    {
+      "id": "ferhat-ates-20268",
+      "name": "Ferhat Ateş",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/4081/IFND3202_77NUBP5Z2K_295X350.JPG"
     },
     {
       "id": "cagatay-tam-7184",
@@ -327,7 +327,7 @@
     {
       "id": "elif-oymak-manual",
       "name": "Elif Oymak",
-      "title": "Ofis Asistanı",
+      "title": "Asistan",
       "group": "office",
       "photo": ""
     }
