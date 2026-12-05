@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-04T13:55:05.269Z",
-  "total": 169,
+  "updatedAt": "2026-12-05T13:25:58.735Z",
+  "total": 168,
   "listings": [
     {
       "id": "385206",
@@ -1532,21 +1532,6 @@
       "agent": "Güler Alemdar",
       "image": "https://media.cb.com.tr/StockMediaFiles/5324/Ekran-Resmi-2026-06-09-17-03-34_6FCHNOAJXF_331X224.png",
       "url": "https://www.cb.com.tr/kocaeli-izmit-suverler-satilik/tarla/359941"
-    },
-    {
-      "id": "354845",
-      "title": "Pendik Esenyalı'da Bahçe Kullanımlı Satılık İki Artı Bir Daire",
-      "type": "Satılık",
-      "category": "Bahçe Dubleks",
-      "city": "İstanbul-Anadolu",
-      "district": "Pendik",
-      "neighborhood": "Esenler",
-      "area": "85 m²",
-      "rooms": "2+1",
-      "price": "₺5.500.000",
-      "agent": "Şirin Eyi",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5321/WhatsApp-Image-2026-06-14-at-13-04-56_K8FFOVEVCN_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-esenler-satilik/bahce-dubleks/354845"
     },
     {
       "id": "352581",
