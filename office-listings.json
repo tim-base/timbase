@@ -1,8 +1,23 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-05T13:25:58.735Z",
+  "updatedAt": "2026-12-06T13:37:04.566Z",
   "total": 168,
   "listings": [
+    {
+      "id": "385355",
+      "title": "TUZLA BEYAZ İNCİ KONAKLARINDA CADDE ÜZERİNDE 3+1 KİRALIK DAİRE Favorilerime Ekle Yazdır",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "TUZLA",
+      "neighborhood": "MERKEZ",
+      "area": "120 m²",
+      "rooms": "3+1",
+      "price": "₺55.000",
+      "agent": "Ferhat Ateş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5765/IMG-1573_NGH8O2BR5Q_331X224.JPG",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-yayla-kiralik/daire/385355"
+    },
     {
       "id": "385206",
       "title": "SAKARYA KAYNARCA YENİÇAM'DA YOLA CEPHELİ 3.577 M² SATILIK TARLA",
@@ -182,21 +197,6 @@
       "agent": "Çağatay Tam",
       "image": "https://media.cb.com.tr/StockMediaFiles/5738/bd1e151f-524f-4420-ab56-c9f268cce076_QN5KXTZPOK_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-egitim-satilik/dukkan-magaza/383252"
-    },
-    {
-      "id": "383245",
-      "title": "ÇAVUŞOĞLUNDA KİRALIK 2+1 SIFIR DAİRE",
-      "type": "Kiralık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "KARTAL",
-      "neighborhood": "ÇAVUŞOĞLU",
-      "area": "80 m²",
-      "rooms": "",
-      "price": "₺48.000",
-      "agent": "Çağatay Tam",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5738/DJI-0184_2X2CONL931_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-cavusoglu-kiralik/daire/383245"
     },
     {
       "id": "383241",
