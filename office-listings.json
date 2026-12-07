@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-06T13:37:04.566Z",
-  "total": 168,
+  "updatedAt": "2026-12-07T15:31:35.409Z",
+  "total": 166,
   "listings": [
     {
       "id": "385355",
@@ -182,21 +182,6 @@
       "agent": "Çağatay Tam",
       "image": "https://media.cb.com.tr/StockMediaFiles/5738/DJI-0494_KHW8CE2DW2_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-findikli-satilik/daire/383254"
-    },
-    {
-      "id": "383252",
-      "title": "KADIKÖY ZİVERBEYDE 200 M2 CADDEYE 2.BİNA SATILIK KÖŞE DÜKKAN",
-      "type": "Satılık",
-      "category": "Dükkan / Mağaza",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "TUĞLACI BAŞI",
-      "area": "300 m²",
-      "rooms": "",
-      "price": "₺36.000.000",
-      "agent": "Çağatay Tam",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5738/bd1e151f-524f-4420-ab56-c9f268cce076_QN5KXTZPOK_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-egitim-satilik/dukkan-magaza/383252"
     },
     {
       "id": "383241",
@@ -1697,21 +1682,6 @@
       "agent": "Oğulcan Süleyman Evran",
       "image": "https://media.cb.com.tr/StockMediaFiles/5232/dji-fly-20260430-111430-0010-1777537110205-photo-beautify_5HB11VC59Z_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-kiralik/depo-antrepo/347085"
-    },
-    {
-      "id": "358254",
-      "title": "Maltepe Feyzullah'ta Satılık Geniş 3+1 Merkezi Daire",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "MALTEPE",
-      "area": "110 m²",
-      "rooms": "3+1",
-      "price": "₺14.750.000",
-      "agent": "Serap Yiğit",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5717/1000181486_YAWFCG5I1E_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-feyzullah-satilik/daire/358254"
     },
     {
       "id": "364673",
