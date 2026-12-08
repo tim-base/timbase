@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-07T15:31:23.752Z",
+  "updatedAt": "2026-12-08T15:34:29.916Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -24,18 +24,18 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/12/1681_OIYGF1BTC5_295X350.jpg"
     },
     {
-      "id": "ferhat-ates-20268",
-      "name": "Ferhat Ateş",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/4081/IFND3202_77NUBP5Z2K_295X350.JPG"
-    },
-    {
       "id": "ali-veysel-basalak-20840",
       "name": "Ali Veysel Başalak",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5132/tempImageXubsP2_RYVVNU4IVB_295X350.jpg"
+    },
+    {
+      "id": "ferhat-ates-20268",
+      "name": "Ferhat Ateş",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/4081/IFND3202_77NUBP5Z2K_295X350.JPG"
     },
     {
       "id": "cagatay-tam-7184",
@@ -122,6 +122,13 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/1826/377274-01-h_YOGT8QBW31_295X350.jpg"
     },
     {
+      "id": "murat-seker-21062",
+      "name": "Murat Şeker",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/4842/tempImageB4kJt0_NAERLR6WS1_295X350.jpg"
+    },
+    {
       "id": "muhammet-ali-kose-26180",
       "name": "Muhammet Ali Köse",
       "title": "Gayrimenkul Danışmanı",
@@ -148,13 +155,6 @@
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5701/72169F28-22B7-4E61-9E12-1458A47EFE2F_DV5QQG5NKJ_295X350.PNG"
-    },
-    {
-      "id": "murat-seker-21062",
-      "name": "Murat Şeker",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/4842/tempImageB4kJt0_NAERLR6WS1_295X350.jpg"
     },
     {
       "id": "ogulcan-suleyman-evran-25449",
