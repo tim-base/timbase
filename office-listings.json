@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-17T09:48:02.769Z",
-  "total": 170,
+  "updatedAt": "2026-12-17T11:00:16.069Z",
+  "total": 171,
   "listings": [
     {
       "id": "386157",
@@ -1532,6 +1532,21 @@
       "agent": "Funda Vurucu Dumlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/5480/tempImageuCOUel_ZVJQ9S4WFJ_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-aydinli-satilik/ticari-imarli/365939"
+    },
+    {
+      "id": "364432",
+      "title": "mesa flora üsküdar'da prestijli geniş daire",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "ÜSKÜDAR",
+      "neighborhood": "BURHANİYE",
+      "area": "170 m²",
+      "rooms": "3+1",
+      "price": "₺49.000.000",
+      "agent": "Derin Alantor",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5464/DSCF9452_EVH5SZ5USU_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-uskudar-burhaniye-satilik/daire/364432"
     },
     {
       "id": "360436",
