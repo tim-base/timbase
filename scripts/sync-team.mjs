@@ -27,6 +27,11 @@ function attribute(tag, name) {
   const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return tag.match(new RegExp(`\\b${escaped}\\s*=\\s*(["'])(.*?)\\1`, 'i'))?.[2] ?? '';
 }
+function contentByClass(markup, className) {
+  const escaped = className.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const match = markup.match(new RegExp(`<([a-z][\\w:-]*)\\b[^>]*class=["'][^"']*\\b${escaped}\\b[^"']*["'][^>]*>([\\s\\S]*?)<\\/\\1>`, 'i'));
+  return match?.[2] ?? '';
+}
 function groupFor(title) {
   return /broker|owner|ofis|asistan|direktör/i.test(title) ? 'office' : 'advisor';
 }
@@ -37,8 +42,8 @@ for (const match of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
   if (!/\bteam-item\b/i.test(attribute(`<a ${opening}>`, 'class'))) continue;
   const href = attribute(`<a ${opening}>`, 'href');
   if (!/^\/danismanlar\/[\w\-ğüşöçıİĞÜŞÖÇ]+$/i.test(href)) continue;
-  const name = textFrom(body.match(/<h5\b[^>]*class=["'][^"']*card-title[^"']*["'][^>]*>([\s\S]*?)<\/h5>/i)?.[1] ?? '');
-  const title = textFrom(body.match(/<div\b[^>]*class=["'][^"']*card-footer[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] ?? '');
+  const name = textFrom(contentByClass(body, 'card-title'));
+  const title = textFrom(contentByClass(body, 'card-footer'));
   const photoUrl = attribute(body.match(/<img\b[^>]*>/i)?.[0] ?? '', 'src');
   let photo = '';
   try {
