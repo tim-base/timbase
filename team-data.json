@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-08T15:34:29.916Z",
+  "updatedAt": "2026-12-17T09:47:53.478Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -66,18 +66,18 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/5471/0C10F240-2F70-4679-95F0-EDDDC372141F_D29VQCJ14U_295X350.jpeg"
     },
     {
-      "id": "serap-yigit-26252",
-      "name": "Serap Yiğit",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5176/oDuL-2_1SZS8CHHWA_295X350.jpeg"
-    },
-    {
       "id": "derya-sevik-26179",
       "name": "Derya Sevik",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5583/1000267012_J4719SNJ1W_295X350.png"
+    },
+    {
+      "id": "serap-yigit-26252",
+      "name": "Serap Yiğit",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5176/oDuL-2_1SZS8CHHWA_295X350.jpeg"
     },
     {
       "id": "sirin-eyi-26118",
@@ -196,7 +196,7 @@
       "name": "Derin Alantor",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5464/31B2DA54-92BA-460B-AF13-E9373CFAD070_JP57QRXBIV_295X350.jpeg"
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5775/derin_DH49XOFJFT_295X350.jpg"
     },
     {
       "id": "irem-kikiler-25845",
@@ -204,13 +204,6 @@
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5457/ED30331A-EBB4-4440-B395-348EF3C20489_31G586VXK9_295X350.png"
-    },
-    {
-      "id": "israfil-kursad-coskun-26966",
-      "name": "İsrafil Kürşad Coşkun",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5603/606731209-18565968973012445-5727189543896720873-n_YFDWJLW7JL_295X350.jpg"
     },
     {
       "id": "nurcan-okan-25433",
@@ -255,11 +248,25 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/2177/105458-hasan-karaarduc-1-_XNIFEZISFX_295X350.jpg"
     },
     {
+      "id": "aybike-alev-yanar-27541",
+      "name": "Aybike Alev Yanar",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5761/b4295389-5eb3-467b-82d6-2c11ab464f04-Aybike-Alev-Yanar_DTX71HR8FF_295X350.jpeg"
+    },
+    {
       "id": "eda-kilicarslan-27253",
       "name": "Eda Kılıçarslan",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5689/WhatsApp-Image-2026-10-26-at-13-30-29_YYX9Y8YT0W_295X350.jpeg"
+    },
+    {
+      "id": "elif-asya-can-27395",
+      "name": "Elif Asya Can",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5720/IMG-7512-Elif-Asya-can_TNKX0UU38A_295X350.jpeg"
     },
     {
       "id": "filiz-oztekin-27509",
@@ -309,13 +316,6 @@
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/2219/sina_4X29Z45R53_295X350.jpg"
-    },
-    {
-      "id": "yigit-ceboglu-27217",
-      "name": "Yiğit Çeboğlu",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5676/WhatsApp-Image-2026-09-28-at-17-09-23_CLRYY0JSO3_295X350.jpeg"
     },
     {
       "id": "hilal-durmaz-21886",

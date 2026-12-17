@@ -1,8 +1,113 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-08T15:34:36.340Z",
-  "total": 176,
+  "updatedAt": "2026-12-17T09:48:02.769Z",
+  "total": 170,
   "listings": [
+    {
+      "id": "386157",
+      "title": "TUZLA BEYAZ İNCİ KONAKLARINDA CADDE ÜZERİNDE 3+1 KİRALIK DAİRE Favorilerime Ekle Yazdır",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "TUZLA",
+      "neighborhood": "MERKEZ",
+      "area": "120 m²",
+      "rooms": "3+1",
+      "price": "₺55.000",
+      "agent": "Ferhat Ateş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5765/IMG-1573_NGH8O2BR5Q_331X224.JPG",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-yayla-kiralik/daire/386157"
+    },
+    {
+      "id": "386116",
+      "title": "ESENTEPE'DE MERKEZİ KONUMDA 2 BLOKLU SİTEDE 3+1 SATILIK DAİRE",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "KARTAL",
+      "neighborhood": "ESENTEPE",
+      "area": "150 m²",
+      "rooms": "3+1",
+      "price": "₺8.250.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5781/tempImagecHquPV_6CZEIN6CLF_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-esentepe-satilik/daire/386116"
+    },
+    {
+      "id": "386110",
+      "title": "Kordonboyu sahilde kapanmaz deniz manzaralı satılık 2+1 daire",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "KARTAL",
+      "neighborhood": "AŞAĞI",
+      "area": "90 m²",
+      "rooms": "",
+      "price": "₺19.500.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5781/IMG-9133-2_Z5CARUNNF4_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-kordonboyu-satilik/daire/386110"
+    },
+    {
+      "id": "386078",
+      "title": "MESA CADDEDE YÜKSEK KAT MANZARALI 1+1 KİRALIK DAİRE",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "MALTEPE",
+      "area": "76 m²",
+      "rooms": "",
+      "price": "₺63.000",
+      "agent": "Çağatay Tam",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5780/DJI-0322-2_HYC6CZ99OQ_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-feyzullah-kiralik/daire/386078"
+    },
+    {
+      "id": "385682",
+      "title": "Bodrumda Deposu Olan 300 m2 Cadde Üzerinde Kiralık Dükkan",
+      "type": "Kiralık",
+      "category": "Dükkan / Mağaza",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAŞIBÜYÜK",
+      "area": "300 m²",
+      "rooms": "1+1",
+      "price": "₺100.000",
+      "agent": "Şirin Eyi",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5772/WhatsApp-Image-2026-12-09-at-15-36-57-8-_RF85EA3V22_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-zumrutevler-kiralik/dukkan-magaza/385682"
+    },
+    {
+      "id": "385657",
+      "title": "DUMANKAYA HORİZONDA KİRALIK FULL MANZARALI 3,5+1 KDV'Lİ OFİS",
+      "type": "Kiralık",
+      "category": "Ofis",
+      "city": "İSTANBUL",
+      "district": "KARTAL",
+      "neighborhood": "AŞAĞI",
+      "area": "210 m²",
+      "rooms": "",
+      "price": "₺165.000",
+      "agent": "Çağatay Tam",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5772/DJI-0320_0L4X9NODEH_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-kordonboyu-kiralik/ofis/385657"
+    },
+    {
+      "id": "385615",
+      "title": "Esenkent iett blokrai kiralık2+1 daire",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İstanbul-Anadolu",
+      "district": "Maltepe",
+      "neighborhood": "Esenkent",
+      "area": "",
+      "rooms": "",
+      "price": "₺43.000",
+      "agent": "Derya Sevik",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5771/1000289433_NPB7Y43DB9_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-esenkent-kiralik/daire/385615"
+    },
     {
       "id": "385581",
       "title": "İzmir Menemende Gelişen Bölgede Yatırımlık Satılık Tarla",
@@ -62,21 +167,6 @@
       "agent": "Çağatay Tam",
       "image": "https://media.cb.com.tr/StockMediaFiles/5766/DJI-0312_SXVIRA4LD7_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-girne-satilik/daire/385360"
-    },
-    {
-      "id": "385355",
-      "title": "TUZLA BEYAZ İNCİ KONAKLARINDA CADDE ÜZERİNDE 3+1 KİRALIK DAİRE Favorilerime Ekle Yazdır",
-      "type": "Kiralık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "TUZLA",
-      "neighborhood": "MERKEZ",
-      "area": "120 m²",
-      "rooms": "3+1",
-      "price": "₺55.000",
-      "agent": "Ferhat Ateş",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5765/IMG-1573_NGH8O2BR5Q_331X224.JPG",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-yayla-kiralik/daire/385355"
     },
     {
       "id": "385349",
@@ -199,21 +289,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/bahce-dubleks/385025"
     },
     {
-      "id": "385024",
-      "title": "Gedik center satılık 2+1",
-      "type": "Satılık",
-      "category": "Bahçe Dubleks",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAĞLAR BAŞI",
-      "area": "",
-      "rooms": "",
-      "price": "₺11.750.000",
-      "agent": "Ali Veysel Başalak",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5760/IMG-9810_1RLUD5VS3L_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/bahce-dubleks/385024"
-    },
-    {
       "id": "384874",
       "title": "Petrol-iş te merkezi konumda 2+1 satılık daire",
       "type": "Satılık",
@@ -302,21 +377,6 @@
       "agent": "Remzi Beyreli",
       "image": "https://media.cb.com.tr/StockMediaFiles/5739/1-DJI-20251027185351-0001-D-jpg_96XU7K154U_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-orhantepe-satilik/ikiz-villa/383356"
-    },
-    {
-      "id": "383254",
-      "title": "YEDİTEPE ÜNİVERSİTESİ ALT KAPISINDA SATILIK EŞYALI 1+0 DAİRE",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "FINDIKLI",
-      "area": "45 m²",
-      "rooms": "",
-      "price": "₺3.700.000",
-      "agent": "Çağatay Tam",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5738/DJI-0494_KHW8CE2DW2_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-findikli-satilik/daire/383254"
     },
     {
       "id": "383252",
@@ -754,21 +814,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-aydinevler-satilik/dukkan-magaza/377868"
     },
     {
-      "id": "377850",
-      "title": "Petrol İş Mahallesinde Kapalı Otoparklı 3+1 Kiralık Daire",
-      "type": "Kiralık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "KARTAL",
-      "neighborhood": "PETROL-İŞ",
-      "area": "120 m²",
-      "rooms": "3+1",
-      "price": "₺69.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5657/20250722-173546_YBPAVXIJDY_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-petrolis-kiralik/daire/377850"
-    },
-    {
       "id": "377310",
       "title": "İDEALTEPE E5'TE PRESTİJLİ BİNADA KDVLİ 400 M2 KİRALIK PLAZA KATI",
       "type": "Kiralık",
@@ -1129,21 +1174,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-aydintepe-satilik/komple-bina/374498"
     },
     {
-      "id": "374108",
-      "title": "Markanız için E-5 Tuzla'da 550 m² prestijli kiralık mağaza",
-      "type": "Kiralık",
-      "category": "Dükkan / Mağaza",
-      "city": "İSTANBUL",
-      "district": "TUZLA",
-      "neighborhood": "AYDINLI M",
-      "area": "570 m²",
-      "rooms": "",
-      "price": "₺230.000",
-      "agent": "Murat Aydemir",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5593/1_YESU3O839F_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-aydintepe-kiralik/dukkan-magaza/374108"
-    },
-    {
       "id": "373948",
       "title": "YALOVA ARMUTLU FISTIKLI KÖYÜ'NDE M2 AVANTAJLI ZEYTİNLİK",
       "type": "Satılık",
@@ -1174,21 +1204,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-dogu-kiralik/dukkan-magaza/373675"
     },
     {
-      "id": "373582",
-      "title": "M.Akif Mah. Her Katta Tek Daire Panoramik manzara Geniş Daire",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "SULTANBEYLİ",
-      "neighborhood": "MEHMET AKİF ERSOY M",
-      "area": "92 m²",
-      "rooms": "2+1",
-      "price": "₺2.750.000",
-      "agent": "Yalçın Özpınar",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5582/1_1XBOFWQTU0_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-sultanbeyli-mehmet-akif-satilik/daire/373582"
-    },
-    {
       "id": "373548",
       "title": "TARAKLI TERMALDE TAPULU 2+1 DEVRE MÜLK | 23 KASIM 7 ARALIK",
       "type": "Satılık",
@@ -1202,21 +1217,6 @@
       "agent": "Serap Yiğit",
       "image": "https://media.cb.com.tr/StockMediaFiles/5582/27855-b_G0KVO5XS2G_331X224.jpg",
       "url": "https://www.cb.com.tr/sakarya-tarakli-ulucami-satilik/devremulk/373548"
-    },
-    {
-      "id": "373441",
-      "title": "Seçkin Konaklar Sitesinde Deniz Manzaralı 3+1",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "KARTAL",
-      "neighborhood": "ATALAR",
-      "area": "140 m²",
-      "rooms": "3+1",
-      "price": "₺12.750.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5579/20220605-180743_QNN9ZIHHKK_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-atalar-satilik/daire/373441"
     },
     {
       "id": "373409",
@@ -1639,21 +1639,6 @@
       "url": "https://www.cb.com.tr/balikesir-marmara-cinarli-satilik/imarli/353513"
     },
     {
-      "id": "352581",
-      "title": "KIRKLARELİ MERKEZ YÖRÜKBAYIRDA 531.173 m2 YATIRIM ALAN",
-      "type": "Satılık",
-      "category": "Tarla",
-      "city": "KIRKLARELİ",
-      "district": "MERKEZ",
-      "neighborhood": "YÖRÜKBAYIR K",
-      "area": "",
-      "rooms": "",
-      "price": "₺172.000.000",
-      "agent": "Oğulcan Süleyman Evran",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5320/IMG-2660_R36449WF00_331X224.jpeg",
-      "url": "https://www.cb.com.tr/kirklareli-merkez-yurukbayiri-satilik/tarla/352581"
-    },
-    {
       "id": "352090",
       "title": "MALTEPE HUZUREVİ METROYA 5 DK | 975 m² KÖŞE KONUM TİCARİ ARSA",
       "type": "Kiralık",
@@ -1727,21 +1712,6 @@
       "agent": "Ali Öner",
       "image": "https://media.cb.com.tr/StockMediaFiles/5278/WhatsApp-Image-2026-05-22-at-15-13-32-2-_ERXDPF1GW6_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-merdivenkoy-kiralik/dukkan-magaza/350338"
-    },
-    {
-      "id": "350048",
-      "title": "Balya Bengiler'de Maden ve Tarım Aksında 6.202 m² Tek Parsel!",
-      "type": "Satılık",
-      "category": "Tarla",
-      "city": "BALIKESİR",
-      "district": "BALYA",
-      "neighborhood": "BENGİLER K",
-      "area": "",
-      "rooms": "",
-      "price": "₺900.000",
-      "agent": "Murat Aydemir",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5258/IMG-0818_D8EBZFKNW1_331X224.jpeg",
-      "url": "https://www.cb.com.tr/balikesir-balya-bengiler-satilik/tarla/350048"
     },
     {
       "id": "356852",
@@ -1864,21 +1834,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-findikli-satilik/komple-bina/345694"
     },
     {
-      "id": "356718",
-      "title": "Çanakkale,Gelibolu,Demirtepe,Kepir'de 2.182,41m2",
-      "type": "Satılık",
-      "category": "Tarla",
-      "city": "ÇANAKKALE",
-      "district": "GELİBOLU",
-      "neighborhood": "DEMİRTEPE K",
-      "area": "",
-      "rooms": "",
-      "price": "₺3.150.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5404/440836_Z9JX1Z0XYZ_331X224.jpg",
-      "url": "https://www.cb.com.tr/canakkale-gelibolu-demirtepe-satilik/tarla/356718"
-    },
-    {
       "id": "356523",
       "title": "ATAŞEHİR HASTANELER BÖLGESİNDE YOLA CEPHELİ KİRALIK PLAZA",
       "type": "Kiralık",
@@ -1922,36 +1877,6 @@
       "agent": "Remzi Beyreli",
       "image": "https://media.cb.com.tr/StockMediaFiles/5129/Gedikli1_BBJK3VU344_331X224.jpg",
       "url": "https://www.cb.com.tr/kocaeli-izmit-gedikli-satilik/konut-imarli/340692"
-    },
-    {
-      "id": "340372",
-      "title": "Koşuyolu Parkına Cephe Ticari+Konut İmarlı Villa",
-      "type": "Satılık",
-      "category": "Konut + Ticaret",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "MECİDİYE M",
-      "area": "",
-      "rooms": "",
-      "price": "₺119.000.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5125/11_6GXYDVBV4H_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-kosuyolu-satilik/konut-ticaret/340372"
-    },
-    {
-      "id": "340370",
-      "title": "Koşuyolu Parkına Cephe Ticari+Konut İmarlı Bina",
-      "type": "Satılık",
-      "category": "Komple Bina",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "MECİDİYE M",
-      "area": "220 m²",
-      "rooms": "4+1",
-      "price": "₺119.000.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5124/13_QLUC01XE2J_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-kosuyolu-satilik/komple-bina/340370"
     },
     {
       "id": "338741",
@@ -2012,21 +1937,6 @@
       "agent": "Remzi Beyreli",
       "image": "https://media.cb.com.tr/StockMediaFiles/5082/DJI-20250828165340-0002-D_5QCR34RXUD_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-sile-cavus-satilik/villa/337240"
-    },
-    {
-      "id": "336027",
-      "title": "Koşuyolu Parkına Cephe Ticari İmarlı Villa",
-      "type": "Satılık",
-      "category": "Villa",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "MECİDİYE M",
-      "area": "220 m²",
-      "rooms": "4+1",
-      "price": "₺120.000.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5061/DSC02592_CT1J7JEI9W_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-kosuyolu-satilik/villa/336027"
     },
     {
       "id": "356370",
