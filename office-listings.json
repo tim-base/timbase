@@ -1,8 +1,38 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-17T11:00:16.069Z",
-  "total": 171,
+  "updatedAt": "2026-12-18T10:37:20.768Z",
+  "total": 173,
   "listings": [
+    {
+      "id": "386432",
+      "title": "Gedik center satılık daire",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAĞLAR BAŞI",
+      "area": "",
+      "rooms": "",
+      "price": "₺25.000.000",
+      "agent": "Ali Veysel Başalak",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5786/IMG-9810_H73510DZBJ_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/daire/386432"
+    },
+    {
+      "id": "386290",
+      "title": "Esenkent Metro 'ya Yürüme Mesafesinde Kiralık Ofis 3+1",
+      "type": "Kiralık",
+      "category": "Ofis",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "ATIŞ OKULU",
+      "area": "110 m²",
+      "rooms": "3+1",
+      "price": "₺65.000",
+      "agent": "Remzi Beyreli",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5783/WhatsApp-Image-2023-12-13-at-23-36-25_BCEIDEI533_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-esenkent-kiralik/ofis/386290"
+    },
     {
       "id": "386157",
       "title": "TUZLA BEYAZ İNCİ KONAKLARINDA CADDE ÜZERİNDE 3+1 KİRALIK DAİRE Favorilerime Ekle Yazdır",
