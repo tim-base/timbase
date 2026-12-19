@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-18T10:37:12.712Z",
+  "updatedAt": "2026-12-19T10:06:34.308Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -108,6 +108,13 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/5157/288171_CHE11SY04U_295X350.jpg"
     },
     {
+      "id": "murat-seker-21062",
+      "name": "Murat Şeker",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/4842/tempImageB4kJt0_NAERLR6WS1_295X350.jpg"
+    },
+    {
       "id": "mustafa-kutlu-26318",
       "name": "Mustafa Kutlu",
       "title": "Gayrimenkul Danışmanı",
@@ -120,13 +127,6 @@
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/1826/377274-01-h_YOGT8QBW31_295X350.jpg"
-    },
-    {
-      "id": "murat-seker-21062",
-      "name": "Murat Şeker",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/4842/tempImageB4kJt0_NAERLR6WS1_295X350.jpg"
     },
     {
       "id": "muhammet-ali-kose-26180",

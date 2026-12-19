@@ -1,8 +1,38 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-18T10:37:20.768Z",
-  "total": 173,
+  "updatedAt": "2026-12-19T10:06:40.243Z",
+  "total": 175,
   "listings": [
+    {
+      "id": "386856",
+      "title": "PENDİK YAYALAR MOZAİK PARK SİTESİ’NDE BOŞ SATILIK 4+2 ÇİFT GİRİŞLİ DUBLEKS DAİRE",
+      "type": "Satılık",
+      "category": "Dubleks",
+      "city": "İSTANBUL",
+      "district": "PENDİK",
+      "neighborhood": "YAYALAR",
+      "area": "240 m²",
+      "rooms": "4+2",
+      "price": "₺14.000.000",
+      "agent": "Funda Vurucu Dumlu",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5789/Adsiz-tasarim_WPFGQ0O6FV_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-yayalar-satilik/dubleks/386856"
+    },
+    {
+      "id": "386853",
+      "title": "MALTEPE D100 CEPHELİ | 360° DENİZ VE ADALAR MANZARALI | TAM KAT PRESTİJLİ PLAZA OFİSİ",
+      "type": "Kiralık",
+      "category": "Ofis Katı",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "CEVİZLİ",
+      "area": "440 m²",
+      "rooms": "",
+      "price": "₺325.000",
+      "agent": "Funda Vurucu Dumlu",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5788/248DDD81-C113-46DD-BE09-71165C97F96E_LNU90CPR0P_331X224.png",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-cevizli-kiralik/ofis-kati/386853"
+    },
     {
       "id": "386432",
       "title": "Gedik center satılık daire",
@@ -92,6 +122,21 @@
       "agent": "Çağatay Tam",
       "image": "https://media.cb.com.tr/StockMediaFiles/5780/DJI-0322-2_HYC6CZ99OQ_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-feyzullah-kiralik/daire/386078"
+    },
+    {
+      "id": "385683",
+      "title": "Balıkesir kepsut derelide 361 m2 müstakil tapulu arsa",
+      "type": "Satılık",
+      "category": "İmarlı",
+      "city": "BALIKESİR",
+      "district": "KEPSUT",
+      "neighborhood": "DERELİ M",
+      "area": "",
+      "rooms": "",
+      "price": "₺750.000",
+      "agent": "Şirin Eyi",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5772/WhatsApp-Image-2026-12-09-at-14-58-55-2-_3H4KNT1CQD_331X224.jpeg",
+      "url": "https://www.cb.com.tr/balikesir-kepsut-dereli-satilik/imarli/385683"
     },
     {
       "id": "385682",
@@ -242,21 +287,6 @@
       "agent": "Şirin Eyi",
       "image": "https://media.cb.com.tr/StockMediaFiles/5765/WhatsApp-Image-2026-12-05-at-14-20-14_T0FLWBEIHW_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-uskudar-validei-atik-kiralik/daire/385337"
-    },
-    {
-      "id": "385331",
-      "title": "Çayırova'da Akse Mah. Site İçerisinde Satılık Geniş Üç Artı Bir",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "KOCAELİ",
-      "district": "ÇAYIROVA",
-      "neighborhood": "AKSE",
-      "area": "130 m²",
-      "rooms": "3+1",
-      "price": "₺4.300.000",
-      "agent": "Şirin Eyi",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5765/WhatsApp-Image-2026-12-05-at-13-43-55-3-_SRGJVX69L2_331X224.jpeg",
-      "url": "https://www.cb.com.tr/kocaeli-cayirova-akse-satilik/daire/385331"
     },
     {
       "id": "385318",
