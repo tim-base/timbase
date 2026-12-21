@@ -1,8 +1,23 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-20T10:12:25.979Z",
-  "total": 175,
+  "updatedAt": "2026-12-21T11:54:41.906Z",
+  "total": 176,
   "listings": [
+    {
+      "id": "387105",
+      "title": "Maltepe gedik center 3+1 satılkk",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAĞLAR BAŞI",
+      "area": "",
+      "rooms": "",
+      "price": "₺13.150.000",
+      "agent": "Ali Veysel Başalak",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5792/IMG-9810_ES6312343L_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/daire/387105"
+    },
     {
       "id": "386856",
       "title": "PENDİK YAYALAR MOZAİK PARK SİTESİ’NDE BOŞ SATILIK 4+2 ÇİFT GİRİŞLİ DUBLEKS DAİRE",
