@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-23T11:33:24.401Z",
+  "updatedAt": "2026-12-24T11:36:07.262Z",
   "total": 180,
   "listings": [
     {
@@ -362,6 +362,21 @@
       "agent": "Şirin Eyi",
       "image": "https://media.cb.com.tr/StockMediaFiles/5765/WhatsApp-Image-2026-12-05-at-14-20-14_T0FLWBEIHW_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-uskudar-validei-atik-kiralik/daire/385337"
+    },
+    {
+      "id": "385331",
+      "title": "Çayırova'da Akse Mah. Site İçerisinde Satılık Geniş Üç Artı Bir",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "KOCAELİ",
+      "district": "ÇAYIROVA",
+      "neighborhood": "AKSE",
+      "area": "130 m²",
+      "rooms": "3+1",
+      "price": "₺4.300.000",
+      "agent": "Şirin Eyi",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5765/WhatsApp-Image-2026-12-05-at-13-43-55-3-_SRGJVX69L2_331X224.jpeg",
+      "url": "https://www.cb.com.tr/kocaeli-cayirova-akse-satilik/daire/385331"
     },
     {
       "id": "385318",
@@ -1757,21 +1772,6 @@
       "agent": "Abidin Şahin",
       "image": "https://media.cb.com.tr/StockMediaFiles/5351/Orta-DJI-20260606125709-0079-D_4UC92DPJ14_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-idealtepe-kiralik/plaza-ofisi/354659"
-    },
-    {
-      "id": "354236",
-      "title": "YAKACIK'TA ADALAR MANZARALI HAVUZLU 4 KATLI 5+2 VİLLA",
-      "type": "Satılık",
-      "category": "Villa",
-      "city": "İSTANBUL",
-      "district": "KARTAL",
-      "neighborhood": "YAKACIK",
-      "area": "300 m²",
-      "rooms": "5+2",
-      "price": "₺49.850.000",
-      "agent": "Oğulcan Süleyman Evran",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5345/dji-fly-20260621-141832-0069-1782041992307-photo-beautify_NQ7AUXIEPG_331X224.JPG",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-yakacik-yeni-satilik/villa/354236"
     },
     {
       "id": "353513",
