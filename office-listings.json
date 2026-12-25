@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-24T11:36:07.262Z",
-  "total": 180,
+  "updatedAt": "2026-12-25T11:36:28.041Z",
+  "total": 177,
   "listings": [
     {
       "id": "387344",
@@ -1204,21 +1204,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-ugurmumcu-satilik/daire/375324"
     },
     {
-      "id": "375277",
-      "title": "Tuzla’da Satılık Dubleks Daire",
-      "type": "Satılık",
-      "category": "Çatı Dubleks",
-      "city": "İSTANBUL",
-      "district": "TUZLA",
-      "neighborhood": "MERKEZ",
-      "area": "140 m²",
-      "rooms": "3+1",
-      "price": "₺9.000.000",
-      "agent": "Nihal Yılmaz",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5613/IMG-4251_IB3WBBJ80U_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-istasyon-satilik/cati-dubleks/375277"
-    },
-    {
       "id": "375264",
       "title": "Ataşehir Satılık 2+1 Genç Daire",
       "type": "Satılık",
@@ -1864,21 +1849,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-merdivenkoy-kiralik/dukkan-magaza/350338"
     },
     {
-      "id": "356852",
-      "title": "Aydın,Didim,Akyeniköy'de 2 kat villa imarlı arsa",
-      "type": "Satılık",
-      "category": "Konut İmarlı",
-      "city": "AYDIN",
-      "district": "DİDİM",
-      "neighborhood": "AKYENİKÖY M",
-      "area": "",
-      "rooms": "",
-      "price": "₺1.350.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5257/360257_WHYEJ49YR9_331X224.jpg",
-      "url": "https://www.cb.com.tr/aydin-didim-ak-yenikoy-satilik/konut-imarli/356852"
-    },
-    {
       "id": "356033",
       "title": "SAKARYA KAYNARCA İLÇESİ 2.319 M2 YATIRIMLIK TARLA",
       "type": "Satılık",
@@ -2012,21 +1982,6 @@
       "agent": "Muhammet Ali Köse",
       "image": "https://media.cb.com.tr/StockMediaFiles/5136/WhatsApp-Image-2025-01-15-at-14-04-24-1-_97K9GSDR6Y_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-uskudar-burhaniye-kiralik/cati-dubleks/356536"
-    },
-    {
-      "id": "340692",
-      "title": "İzmit Gedikli ''de Köy içinde İmarlı Arsa",
-      "type": "Satılık",
-      "category": "Konut İmarlı",
-      "city": "KOCAELİ",
-      "district": "İZMİT",
-      "neighborhood": "GEDİKLİ M",
-      "area": "",
-      "rooms": "",
-      "price": "₺4.600.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5129/Gedikli1_BBJK3VU344_331X224.jpg",
-      "url": "https://www.cb.com.tr/kocaeli-izmit-gedikli-satilik/konut-imarli/340692"
     },
     {
       "id": "338741",
