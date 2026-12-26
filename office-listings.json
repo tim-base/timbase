@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-25T11:36:28.041Z",
-  "total": 177,
+  "updatedAt": "2026-12-26T11:01:58.405Z",
+  "total": 174,
   "listings": [
     {
       "id": "387344",
@@ -122,21 +122,6 @@
       "agent": "Funda Vurucu Dumlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/5788/248DDD81-C113-46DD-BE09-71165C97F96E_LNU90CPR0P_331X224.png",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-cevizli-kiralik/ofis-kati/386853"
-    },
-    {
-      "id": "386432",
-      "title": "Gedik center satılık daire",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAĞLAR BAŞI",
-      "area": "",
-      "rooms": "",
-      "price": "₺25.000.000",
-      "agent": "Ali Veysel Başalak",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5786/IMG-9810_H73510DZBJ_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/daire/386432"
     },
     {
       "id": "386290",
@@ -482,21 +467,6 @@
       "agent": "Funda Vurucu Dumlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/5746/fe1ea372-9b39-49fe-a04c-6ba56e12f831_XP98655N91_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-atasehir-atasehir-ferhat-pasa-kiralik/ticari-bina/384134"
-    },
-    {
-      "id": "384034",
-      "title": "TUZLA POSTANE MAHALLESİ'NDE SIFIR 2+1 KİRALIK DAİRELER",
-      "type": "Kiralık",
-      "category": "Daire",
-      "city": "İstanbul-Anadolu",
-      "district": "Tuzla",
-      "neighborhood": "Postane",
-      "area": "",
-      "rooms": "",
-      "price": "₺40.000",
-      "agent": "Gizem Balaban",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5744/WhatsApp-Image-2026-09-22-at-15-02-48-6-_12HJEY016E_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-postane-kiralik/daire/384034"
     },
     {
       "id": "383372",
@@ -1217,21 +1187,6 @@
       "agent": "Nihal Yılmaz",
       "image": "https://media.cb.com.tr/StockMediaFiles/5612/IMG-4294_LLHUX2SVEX_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-atasehir-inonu-satilik/daire/375264"
-    },
-    {
-      "id": "375217",
-      "title": "Maltepe,Aydınevler 5+2 dubleks,yabancı satışına uygun",
-      "type": "Satılık",
-      "category": "Dubleks",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAŞIBÜYÜK",
-      "area": "240 m²",
-      "rooms": "5+2",
-      "price": "₺14.750.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5611/545267_NXHH7U842I_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-aydinevler-satilik/dubleks/375217"
     },
     {
       "id": "375184",
