@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-26T11:01:38.996Z",
+  "updatedAt": "2026-12-27T11:12:37.687Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -185,18 +185,18 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/5345/90B8B59E-0575-4B79-BFF5-E283E1B43BCE_Y8TAGC8HTD_295X350.jpeg"
     },
     {
-      "id": "burak-yildiz-25448",
-      "name": "Burak Yıldız",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5525/IMG-0754_G0DRKZB6DJ_295X350.jpeg"
-    },
-    {
       "id": "derin-alantor-26181",
       "name": "Derin Alantor",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5775/derin_DH49XOFJFT_295X350.jpg"
+    },
+    {
+      "id": "burak-yildiz-25448",
+      "name": "Burak Yıldız",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5525/IMG-0754_G0DRKZB6DJ_295X350.jpeg"
     },
     {
       "id": "irem-kikiler-25845",
