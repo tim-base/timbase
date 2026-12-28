@@ -1,8 +1,38 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-27T11:12:43.655Z",
-  "total": 174,
+  "updatedAt": "2026-12-28T13:15:50.593Z",
+  "total": 173,
   "listings": [
+    {
+      "id": "388079",
+      "title": "PENDİK KURTKÖY PORTEKİZ SİTESİ 2+1 KİRALIK DAİRE",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "PENDİK",
+      "neighborhood": "KURTKÖY",
+      "area": "110 m²",
+      "rooms": "2+1",
+      "price": "₺55.000",
+      "agent": "Metin Cemal Aydın",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5804/1_PZROYNV4B1_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-kurtkoy-kiralik/daire/388079"
+    },
+    {
+      "id": "387425",
+      "title": "KURTKÖY KİRALIK",
+      "type": "Kiralık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "PENDİK",
+      "neighborhood": "KURTKÖY",
+      "area": "110 m²",
+      "rooms": "2+1",
+      "price": "₺56.500",
+      "agent": "Metin Cemal Aydın",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5797/1_TYHBX5U3BR_331X224.jpeg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-kurtkoy-kiralik/daire/387425"
+    },
     {
       "id": "387344",
       "title": "MALTEPE YALI MAHALLESİ'NDE SATILIK 2+1 DAİRE",
@@ -77,21 +107,6 @@
       "agent": "Nihal Yılmaz",
       "image": "https://media.cb.com.tr/StockMediaFiles/5792/IMG-4499_39VIONE2JH_331X224.jpeg",
       "url": "https://www.cb.com.tr/bilecik-merkez-pelitozu-satilik/mustakil-ev/387107"
-    },
-    {
-      "id": "387105",
-      "title": "Maltepe gedik center 3+1 satılkk",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAĞLAR BAŞI",
-      "area": "",
-      "rooms": "",
-      "price": "₺13.150.000",
-      "agent": "Ali Veysel Başalak",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5792/IMG-9810_ES6312343L_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-baglarbasi-satilik/daire/387105"
     },
     {
       "id": "386856",
@@ -1142,21 +1157,6 @@
       "agent": "Remzi Beyreli",
       "image": "https://media.cb.com.tr/StockMediaFiles/5618/WhatsApp-Image-2023-10-31-at-13-20-55_U0FI4OOZZ9_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-seyhli-kiralik/ofis/375613"
-    },
-    {
-      "id": "375498",
-      "title": "DATÇA MESUDİYE 7.467 m² ZEYTİNLİK",
-      "type": "Satılık",
-      "category": "Zeytinlik",
-      "city": "MUĞLA",
-      "district": "DATÇA",
-      "neighborhood": "MESUDİYE M",
-      "area": "",
-      "rooms": "",
-      "price": "₺19.000.000",
-      "agent": "Derya Sevik",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5616/ChatGPT-Image-29-Eyl-2026-21-35-35_NSWO7SWHFY_331X224.png",
-      "url": "https://www.cb.com.tr/mugla-datca-mesudiye-satilik/zeytinlik/375498"
     },
     {
       "id": "375324",
@@ -2297,21 +2297,6 @@
       "agent": "Asuman Kavi Balcıoğlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/4148/tempImagePkWWqd_KD5OH5STKA_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-umraniye-yukari-dudullu-kiralik/komple-bina/371678"
-    },
-    {
-      "id": "359783",
-      "title": "Maltepe Aydınevler'de Satılık Havuz Manzaralı 3+1 Daire",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAŞIBÜYÜK",
-      "area": "165 m²",
-      "rooms": "3+1",
-      "price": "₺10.300.000",
-      "agent": "Fatma Gül Özdemir",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5306/36844a6b-9a64-4621-99e6-245720cf7df7_079UUE3HWO_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-aydinevler-satilik/daire/359783"
     },
     {
       "id": "358258",
