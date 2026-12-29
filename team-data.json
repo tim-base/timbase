@@ -1,6 +1,6 @@
 {
   "source": "https://www.cb.com.tr/ofisler/tim",
-  "updatedAt": "2026-12-28T13:15:39.097Z",
+  "updatedAt": "2026-12-29T12:40:15.436Z",
   "members": [
     {
       "id": "abidin-sahin-89",
@@ -143,6 +143,13 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/631/AYTEKİN ASLAN FOTOĞRAF_U2SC6O2SQ0_295X350.jpg"
     },
     {
+      "id": "ogulcan-suleyman-evran-25449",
+      "name": "Oğulcan Süleyman Evran",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5232/C15F8062-A207-43BF-98C0-06C8FA2C91E1_WQC3P0XL1X_295X350.png"
+    },
+    {
       "id": "ali-oner-12991",
       "name": "Ali Öner",
       "title": "Gayrimenkul Danışmanı",
@@ -157,18 +164,18 @@
       "photo": "https://media.cb.com.tr/OfficeUserImages/5701/72169F28-22B7-4E61-9E12-1458A47EFE2F_DV5QQG5NKJ_295X350.PNG"
     },
     {
-      "id": "ogulcan-suleyman-evran-25449",
-      "name": "Oğulcan Süleyman Evran",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5232/C15F8062-A207-43BF-98C0-06C8FA2C91E1_WQC3P0XL1X_295X350.png"
-    },
-    {
       "id": "emre-yunus-dincgil-6148",
       "name": "Emre Yunus Dinçgil",
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/629/Ekran Resmi 2020-03-16 10.49.59_QUDF1IY2IJ_295X350.png"
+    },
+    {
+      "id": "burak-yildiz-25448",
+      "name": "Burak Yıldız",
+      "title": "Gayrimenkul Danışmanı",
+      "group": "advisor",
+      "photo": "https://media.cb.com.tr/OfficeUserImages/5525/IMG-0754_G0DRKZB6DJ_295X350.jpeg"
     },
     {
       "id": "gizem-balaban-25855",
@@ -190,13 +197,6 @@
       "title": "Gayrimenkul Danışmanı",
       "group": "advisor",
       "photo": "https://media.cb.com.tr/OfficeUserImages/5775/derin_DH49XOFJFT_295X350.jpg"
-    },
-    {
-      "id": "burak-yildiz-25448",
-      "name": "Burak Yıldız",
-      "title": "Gayrimenkul Danışmanı",
-      "group": "advisor",
-      "photo": "https://media.cb.com.tr/OfficeUserImages/5525/IMG-0754_G0DRKZB6DJ_295X350.jpeg"
     },
     {
       "id": "irem-kikiler-25845",
