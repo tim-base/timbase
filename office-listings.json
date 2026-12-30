@@ -1,8 +1,53 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-29T12:40:28.103Z",
-  "total": 173,
+  "updatedAt": "2026-12-30T11:56:46.873Z",
+  "total": 170,
   "listings": [
+    {
+      "id": "388368",
+      "title": "Sömestr tatili için ElizThermal Kızılcamam'da 2 haftalık tatil",
+      "type": "Satılık",
+      "category": "Devremülk",
+      "city": "ANKARA",
+      "district": "KIZILCAHAMAM",
+      "neighborhood": "İSMETPAŞA",
+      "area": "85 m²",
+      "rooms": "2+1",
+      "price": "₺550.000",
+      "agent": "Türkan Dinç",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5810/674947_40YGSEZJRX_331X224.jpg",
+      "url": "https://www.cb.com.tr/ankara-kizilcahamam-ismetpasa-satilik/devremulk/388368"
+    },
+    {
+      "id": "388363",
+      "title": "Zümrütevler,Merkezi konumda 2+1",
+      "type": "Satılık",
+      "category": "Daire",
+      "city": "İSTANBUL",
+      "district": "MALTEPE",
+      "neighborhood": "BAŞIBÜYÜK M",
+      "area": "95 m²",
+      "rooms": "2+1",
+      "price": "₺3.500.000",
+      "agent": "Türkan Dinç",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5809/677185_3LY9J21VF3_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-zumrutevler-satilik/daire/388363"
+    },
+    {
+      "id": "388180",
+      "title": "YONCALİFE PENDİK SİTESİNDE 5+2 SATILIK DUBLEX DAİRE",
+      "type": "Satılık",
+      "category": "Dubleks",
+      "city": "İSTANBUL",
+      "district": "PENDİK",
+      "neighborhood": "YENİ",
+      "area": "190 m²",
+      "rooms": "5+2",
+      "price": "₺16.500.000",
+      "agent": "Senem Taş",
+      "image": "https://media.cb.com.tr/StockMediaFiles/5806/IMG-9468_SBAHX9CWT7_331X224.jpg",
+      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-yeni-mahalle-satilik/dubleks/388180"
+    },
     {
       "id": "388079",
       "title": "PENDİK KURTKÖY PORTEKİZ SİTESİ 2+1 KİRALIK DAİRE",
@@ -754,21 +799,6 @@
       "url": "https://www.cb.com.tr/sakarya-serdivan-esentepe-satilik/villa/380704"
     },
     {
-      "id": "380698",
-      "title": "Denizli,Bekilli,Yeşiloba'da üzüm bağı",
-      "type": "Satılık",
-      "category": "Tarla",
-      "city": "DENİZLİ",
-      "district": "BEKİLLİ",
-      "neighborhood": "YEŞİLOBA M",
-      "area": "",
-      "rooms": "",
-      "price": "₺570.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5699/605539_WYNHZQ1T66_331X224.jpg",
-      "url": "https://www.cb.com.tr/denizli-bekilli-yesiloba-satilik/tarla/380698"
-    },
-    {
       "id": "380611",
       "title": "Yıldızpark Manzara Sitesin'de 3+1 Satılık Daire",
       "type": "Satılık",
@@ -1144,21 +1174,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-atasehir-atasehir-ferhat-pasa-kiralik/komple-bina/376554"
     },
     {
-      "id": "375613",
-      "title": "Ankara Caddesi Üzerinde Kiralık 1+1 Ofis-Büro",
-      "type": "Kiralık",
-      "category": "Ofis",
-      "city": "İSTANBUL",
-      "district": "PENDİK",
-      "neighborhood": "ŞEYHLİ",
-      "area": "90 m²",
-      "rooms": "1+1",
-      "price": "₺43.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5618/WhatsApp-Image-2023-10-31-at-13-20-55_U0FI4OOZZ9_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-seyhli-kiralik/ofis/375613"
-    },
-    {
       "id": "375324",
       "title": "Uğur Mumcu Terkos'ta 3+1 | 110 M² Net | Çift Balkon",
       "type": "Satılık",
@@ -1382,36 +1397,6 @@
       "agent": "Fatma Gül Özdemir",
       "image": "https://media.cb.com.tr/StockMediaFiles/5574/4b8ceb8a-301b-4509-834b-038ee2339cdf_3IDFJ3YPJ3_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-sancaktepe-osmangazi-satilik/bahce-dubleks/373150"
-    },
-    {
-      "id": "372136",
-      "title": "İdealtepe'te deniz manzaralı dubleks",
-      "type": "Satılık",
-      "category": "Dubleks",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "İDEALTEPE",
-      "area": "160 m²",
-      "rooms": "2+2",
-      "price": "₺18.500.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5567/520604_4RIYK25B0O_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-idealtepe-satilik/dubleks/372136"
-    },
-    {
-      "id": "372093",
-      "title": "Maltepe,Aydınevler Hilltown AVM,Metroya yakın sitede dybleks",
-      "type": "Satılık",
-      "category": "Dubleks",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "BAŞIBÜYÜK",
-      "area": "170 m²",
-      "rooms": "2+1",
-      "price": "₺7.500.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5566/522725_UFAGCVJZ6O_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-aydinevler-satilik/dubleks/372093"
     },
     {
       "id": "371367",
@@ -2029,21 +2014,6 @@
       "url": "https://www.cb.com.tr/kocaeli-dilovasi-organize-sanayi-bolgesi-kiralik/ticari-bina/371694"
     },
     {
-      "id": "333076",
-      "title": "KADIKÖY ZİVERBEYDE CADDEYE 2.BİNADA 200 M2 SATILIK KÖŞE DÜKKAN",
-      "type": "Satılık",
-      "category": "Dükkan / Mağaza",
-      "city": "İstanbul-Anadolu",
-      "district": "Kadıköy",
-      "neighborhood": "Eğitim",
-      "area": "200 m²",
-      "rooms": "1+0",
-      "price": "₺35.000.000",
-      "agent": "Abidin Şahin",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5015/tempImagebjG0nL_1UZNRQ3GA8_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-egitim-satilik/dukkan-magaza/333076"
-    },
-    {
       "id": "356846",
       "title": "Hattuşa Sağlık Termal kaplıcalar,devre tatil",
       "type": "Satılık",
@@ -2432,21 +2402,6 @@
       "agent": "Mustafa Ergüner",
       "image": "https://media.cb.com.tr/StockMediaFiles/2850/73a5072f-ea3e-4482-910d-a7d1b38407b8-Kopya-Kopya_LDZ2PV5UBF_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-kartal-yakacik-yeni-satilik/ada/192652"
-    },
-    {
-      "id": "332883",
-      "title": "Şeyhli Mah. Ankara Caddesi Üzeri 1+1 Satılık Ofis",
-      "type": "Satılık",
-      "category": "Ofis",
-      "city": "İSTANBUL",
-      "district": "PENDİK",
-      "neighborhood": "ŞEYHLİ",
-      "area": "100 m²",
-      "rooms": "1+1",
-      "price": "₺4.950.000",
-      "agent": "Remzi Beyreli",
-      "image": "https://media.cb.com.tr/StockMediaFiles/2718/WhatsApp-Image-2023-08-11-at-17-57-17_6OFW0Z4G9N_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-pendik-seyhli-satilik/ofis/332883"
     },
     {
       "id": "168544",
