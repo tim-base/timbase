@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2026-12-31T12:25:03.300Z",
-  "total": 133,
+  "updatedAt": "2027-01-01T12:53:35.763Z",
+  "total": 131,
   "listings": [
     {
       "id": "388616",
@@ -979,21 +979,6 @@
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-aydinevler-satilik/dukkan-magaza/377868"
     },
     {
-      "id": "377027",
-      "title": "KOŞUYOLU'NDA EMSALSİZ FİYATLA SATILIK İMARLI 527 M2 FIRSAT ARSA",
-      "type": "Satılık",
-      "category": "Konut + Ticaret",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "MECİDİYE M",
-      "area": "",
-      "rooms": "",
-      "price": "₺79.000.000",
-      "agent": "Abidin Şahin",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5645/DJI-20261003124005-0026-D-pin_GB500ZRGTU_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-kosuyolu-satilik/konut-ticaret/377027"
-    },
-    {
       "id": "377026",
       "title": "KADIKÖY MODA'DA BANKA KİRACILI EMSALSİZ SATILIK FIRSAT DÜKKAN",
       "type": "Satılık",
@@ -1502,21 +1487,6 @@
       "agent": "Asuman Kavi Balcıoğlu",
       "image": "https://media.cb.com.tr/StockMediaFiles/5293/4_BP8JE1SLT2_331X224.jpeg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-tuzla-aydinli-kiralik/ticari-imarli/371646"
-    },
-    {
-      "id": "350338",
-      "title": "FİKİRTEPE'NİN TAM MERKEZİNDE KİRALIK DÜKKAN - MAĞAZA",
-      "type": "Kiralık",
-      "category": "Dükkan / Mağaza",
-      "city": "İSTANBUL",
-      "district": "KADIKÖY",
-      "neighborhood": "MERDİVENKÖY",
-      "area": "540 m²",
-      "rooms": "1+0",
-      "price": "₺835.000",
-      "agent": "Ali Öner",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5278/WhatsApp-Image-2026-05-22-at-15-13-32-2-_ERXDPF1GW6_331X224.jpeg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-kadikoy-merdivenkoy-kiralik/dukkan-magaza/350338"
     },
     {
       "id": "356033",
