@@ -1,7 +1,7 @@
 {
   "source": "https://www.cb.com.tr/ilanlar?officeid=84",
-  "updatedAt": "2027-01-01T12:53:35.763Z",
-  "total": 131,
+  "updatedAt": "2027-01-02T11:33:15.372Z",
+  "total": 129,
   "listings": [
     {
       "id": "388616",
@@ -362,21 +362,6 @@
       "agent": "Çağatay Tam",
       "image": "https://media.cb.com.tr/StockMediaFiles/5766/DJI-0494_YEQUPYXK3S_331X224.jpg",
       "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-findikli-satilik/daire/385380"
-    },
-    {
-      "id": "385360",
-      "title": "MERİÇ LİFE SİTESİNDE SATILIK 3+1 GENİŞ DAİRE",
-      "type": "Satılık",
-      "category": "Daire",
-      "city": "İSTANBUL",
-      "district": "MALTEPE",
-      "neighborhood": "ALTAY ÇEŞME",
-      "area": "140 m²",
-      "rooms": "",
-      "price": "₺13.750.000",
-      "agent": "Çağatay Tam",
-      "image": "https://media.cb.com.tr/StockMediaFiles/5766/DJI-0312_SXVIRA4LD7_331X224.jpg",
-      "url": "https://www.cb.com.tr/istanbul-anadolu-maltepe-girne-satilik/daire/385360"
     },
     {
       "id": "385349",
@@ -1697,21 +1682,6 @@
       "agent": "Türkan Dinç",
       "image": "https://media.cb.com.tr/StockMediaFiles/4799/79291_VBEI64I7KS_331X224.jpg",
       "url": "https://www.cb.com.tr/ankara-nallihan-cayirhan-satilik/tarla/356705"
-    },
-    {
-      "id": "356723",
-      "title": "Hattuşa,Güre Astrya Termal Resort Devre Tatil",
-      "type": "Satılık",
-      "category": "Devremülk",
-      "city": "Balıkesir",
-      "district": "Edremit",
-      "neighborhood": "Güre",
-      "area": "",
-      "rooms": "",
-      "price": "₺300.000",
-      "agent": "Türkan Dinç",
-      "image": "https://media.cb.com.tr/StockMediaFiles/4689/IMG-20250825-WA0038_RP5YOZRIFG_331X224.jpg",
-      "url": "https://www.cb.com.tr/balikesir-edremit-gure-satilik/devremulk/356723"
     },
     {
       "id": "357134",
